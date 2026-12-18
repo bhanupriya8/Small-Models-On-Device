@@ -1,0 +1,4 @@
+model,prediction,raw_output,wall_time_seconds,generation_time_seconds,generated_tokens,tokens_per_second
+qwen2.5:0.5b,negative,negative,3.6691785999573767,0.01749,2,114.35105774728417
+qwen2.5:1.5b,negative,negative,4.55313799995929,0.033801,2,59.16984704594539
+llama3.2:1b,negative,negative,6.284662300022319,0.035844,2,55.79734404642339

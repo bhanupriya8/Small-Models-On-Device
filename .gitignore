@@ -1,0 +1,22 @@
+﻿# Python environments
+.venv/
+.venv-*/
+venv/
+env/
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Temporary files
+*.log
+*.tmp
+# Environment secrets
+.env
+.env.*
+# Jupyter
+.ipynb_checkpoints/
